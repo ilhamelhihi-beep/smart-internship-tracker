@@ -21,28 +21,25 @@ L'objectif est de disposer d'une base de données organisée permettant de suivr
 
 Le projet contient six tables :
  
-|    Table     |      Description                 |
-
-| STUDENTS     | Informations sur les étudiants   |
-| SECTORS      | Secteurs d'activité              |
-| COMPANIES    | Informations sur les entreprises |
-| OFFERS       | Offres de stage                  |
-| APPLICATIONS | Candidatures des étudiants       |
-| INTERVIEWS   | Entretiens liés aux candidatures |
+| STUDENTS     : Informations sur les étudiants   |
+| SECTORS      : Secteurs d'activité              |
+| COMPANIES    : Informations sur les entreprises |
+| OFFERS       : Offres de stage                  |
+| APPLICATIONS : Candidatures des étudiants       |
+| INTERVIEWS   : Entretiens liés aux candidatures |
 
 ## 4. Données
 
 La base de données contient 106 enregistrements répartis comme suit :
 
-|    Table     | Nombre d'enregistrements |
 
-| STUDENTS     |          20              |
-| SECTORS      |           6              |
-| COMPANIES    |          15              |
-| OFFERS       |          25              |
-| APPLICATIONS |          30              |
-| INTERVIEWS   |          10              |
-| **Total**    |       **106**            |
+| STUDENTS     :          20              |
+| SECTORS      :           6              |
+| COMPANIES    :          15              |
+| OFFERS       :          25              |
+| APPLICATIONS :          30              |
+| INTERVIEWS   :          10              |
+| **Total**    :       **106**            |
 
 ## 5. Technologies utilisées
 
@@ -53,14 +50,12 @@ La base de données contient 106 enregistrements répartis comme suit :
 
 ## 6. Organisation du dépôt
 
-|     Fichier          |      Description                                         |
-
-| `01_schema.sql`      | Création des tables et des contraintes                   |
-| `02_data.sql`        | Insertion des données                                    |
-| `03_queries.sql`     | Les 10 requêtes métier du projet                         |
-| `04_transaction.sql` | Démonstration d'une transaction                          |
-| `SKILLS.md`          | Présentation des compétences sélectionnées               |
-| `AI.md`              | Déclaration d'utilisation de l'intelligence artificielle |
+| `01_schema.sql`      : Création des tables et des contraintes                   |
+| `02_data.sql`        : Insertion des données                                    |
+| `03_queries.sql`     : Les 10 requêtes métier du projet                         |
+| `04_transaction.sql` : Démonstration d'une transaction                          |
+| `SKILLS.md`          : Présentation des compétences sélectionnées               |
+| `AI.md`              : Déclaration d'utilisation de l'intelligence artificielle |
 
 ## 7. Exécution du projet
 
